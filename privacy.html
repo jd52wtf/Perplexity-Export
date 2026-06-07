@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Perplexity Chat Exporter, a browser extension for exporting Perplexity AI conversations to Markdown format.">
+  <title>Privacy Policy | Perplexity Chat Exporter</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --text-secondary: #444444;
+      --text-muted: #666666;
+      --border: #d0d0d0;
+      --border-dark: #999999;
+      --bg: #ffffff;
+      --bg-subtle: #f7f7f7;
+      --link: #1a4480;
+      --max-width: 760px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .document {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 56px 32px 72px;
+    }
+
+    .document-header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    .document-header h1 {
+      font-size: 1.625rem;
+      font-weight: normal;
+      letter-spacing: 0.01em;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .document-header .product {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .document-header .effective-date {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .preamble {
+      margin-bottom: 36px;
+      color: var(--text-secondary);
+    }
+
+    .preamble p {
+      margin-bottom: 14px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    section h2 {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 0 0 12px 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #0d2d54;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.875rem;
+      margin: 14px 0;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+    }
+
+    th {
+      background: var(--bg-subtle);
+      font-weight: 600;
+      color: var(--text);
+      width: 36%;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.8125rem;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border: 1px solid var(--border);
+    }
+
+    .subsection-label {
+      font-weight: bold;
+      color: var(--text);
+    }
+
+    .document-footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .document {
+        padding: 36px 20px 48px;
+      }
+
+      th, td {
+        display: block;
+        width: 100%;
+      }
+
+      th {
+        border-bottom: none;
+      }
+
+      td {
+        border-top: none;
+        padding-top: 0;
+      }
+    }
+
+    @media print {
+      body { background: white; }
+      .document { padding: 0; max-width: none; }
+      a { color: var(--text); text-decoration: none; }
+      a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: var(--text-muted);
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="document">
+    <header class="document-header">
+      <p class="product">Perplexity Chat Exporter</p>
+      <h1>Privacy Policy</h1>
+      <p class="effective-date">Effective Date: <time datetime="2026-06-06">June 6, 2026</time></p>
+    </header>
+
+    <div class="preamble">
+      <p>
+        This Privacy Policy (&ldquo;Policy&rdquo;) describes how Perplexity Chat Exporter
+        (&ldquo;the Extension,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) handles information
+        when you use our browser extension. The Extension is provided free of charge and enables
+        users to export their Perplexity AI conversation history to Markdown files stored locally
+        on their device.
+      </p>
+      <p>
+        By installing or using the Extension, you acknowledge that you have read and understood
+        this Policy. If you do not agree with its terms, please do not use the Extension.
+      </p>
+    </div>
+
+    <main>
+      <section id="summary">
+        <h2>1. Summary of Practices</h2>
+        <p>The Extension operates according to the following principles:</p>
+        <ul>
+          <li>All data processing occurs locally within your web browser.</li>
+          <li>The Extension does not collect, store, or transmit user data to the developer or to any third-party server operated by the developer.</li>
+          <li>The Extension does not require users to create an account with the developer.</li>
+          <li>The Extension accesses conversation data only through your existing authenticated session with Perplexity AI&rsquo;s website.</li>
+        </ul>
+      </section>
+
+      <section id="information-collected">
+        <h2>2. Information Accessed</h2>
+        <p>
+          When you use the Extension while visiting
+          <a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">https://www.perplexity.ai</a>,
+          the Extension may access the following information:
+        </p>
+        <ul>
+          <li>Conversation thread content, including titles, messages, citations, and associated metadata;</li>
+          <li>Authentication session status, for the purpose of verifying that you are signed in to Perplexity AI.</li>
+        </ul>
+        <p>
+          Such information is accessed only upon your explicit initiation of an export action.
+          The Extension retrieves this data from Perplexity AI&rsquo;s website using the session
+          cookies maintained by your browser in the ordinary course of visiting that site.
+        </p>
+      </section>
+
+      <section id="use-of-information">
+        <h2>3. Use of Information</h2>
+        <p>Upon your request, the Extension performs the following operations:</p>
+        <ol>
+          <li>Retrieves conversation data from Perplexity AI&rsquo;s application programming interface while you are on the Perplexity AI website;</li>
+          <li>Converts the retrieved data to Markdown format within your browser;</li>
+          <li>Saves the resulting file to your device&rsquo;s local Downloads directory.</li>
+        </ol>
+        <p>The Extension does not:</p>
+        <ul>
+          <li>Transmit conversation content to external servers operated by the developer;</li>
+          <li>Store Perplexity AI credentials, session tokens, or conversation content in browser extension storage;</li>
+          <li>Monitor or record browsing activity outside of the Perplexity AI domain;</li>
+          <li>Employ analytics, advertising, or telemetry mechanisms.</li>
+        </ul>
+      </section>
+
+      <section id="authentication">
+        <h2>4. Authentication</h2>
+        <p>
+          The Extension does not request your Perplexity AI account credentials and does not
+          persist authentication information. The Extension relies upon your browser&rsquo;s
+          existing session with Perplexity AI through same-origin requests
+          (<code>credentials: include</code>). You must maintain an active Perplexity AI session
+          in the same browser profile in order to use the export functionality.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>5. Browser Permissions</h2>
+        <p>The Extension requests the following browser permission:</p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Permission</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>host_permissions: https://www.perplexity.ai/*</code></td>
+              <td>To execute a content script on Perplexity AI web pages and to communicate with Perplexity AI&rsquo;s application programming interface using your existing browser session.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          The Extension does not request <code>storage</code>, <code>cookies</code>,
+          <code>downloads</code>, or broad host permissions such as <code>&lt;all_urls&gt;</code>.
+        </p>
+      </section>
+
+      <section id="third-parties">
+        <h2>6. Third-Party Services</h2>
+        <p><span class="subsection-label">6.1 Perplexity AI.</span> The Extension communicates exclusively with <code>www.perplexity.ai</code> for the purpose of retrieving user-initiated export data. Your use of Perplexity AI&rsquo;s services is subject to Perplexity AI&rsquo;s own terms of service and privacy policy.</p>
+        <p><span class="subsection-label">6.2 Buy Me a Coffee.</span> The Extension&rsquo;s user interface includes an optional hyperlink to a third-party support platform (buymeacoffee.com). No information is transmitted to that platform unless you independently choose to navigate to it.</p>
+      </section>
+
+      <section id="retention">
+        <h2>7. Data Retention</h2>
+        <p>
+          The Extension does not retain conversation data after the export process is complete.
+          Files saved to your Downloads directory remain under your control and are subject to
+          your own data management practices.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>8. Children&rsquo;s Privacy</h2>
+        <p>
+          The Extension is not directed to individuals under the age of 13. We do not knowingly
+          collect personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>9. Amendments to This Policy</h2>
+        <p>
+          We reserve the right to revise this Policy at any time to reflect changes in the
+          Extension&rsquo;s functionality or applicable requirements. The Effective Date at the
+          top of this document indicates the date of the most recent revision. Continued use of
+          the Extension following any amendment constitutes acceptance of the revised Policy.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Information</h2>
+        <p>
+          For inquiries regarding this Privacy Policy or the Extension&rsquo;s data practices,
+          please contact the developer at
+          <a href="https://buymeacoffee.com/swiftriverbio" target="_blank" rel="noopener noreferrer">https://buymeacoffee.com/swiftriverbio</a>.
+        </p>
+      </section>
+
+      <section id="disclaimer">
+        <h2>11. Disclaimer</h2>
+        <p>
+          Perplexity Chat Exporter is an independent software application. It is not affiliated
+          with, endorsed by, or sponsored by Perplexity AI or its parent companies.
+        </p>
+      </section>
+    </main>
+
+    <footer class="document-footer">
+      <p>&copy; 2026 Perplexity Chat Exporter. All rights reserved.</p>
+    </footer>
+  </article>
+</body>
+</html>
