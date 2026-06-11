@@ -205,7 +205,7 @@
     <header class="document-header">
       <p class="product">Perplexity Chat Exporter</p>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Effective Date: <time datetime="2026-06-06">June 6, 2026</time></p>
+      <p class="effective-date">Effective Date: <time datetime="2026-06-11">June 11, 2026</time></p>
     </header>
 
     <div class="preamble">
@@ -263,14 +263,38 @@
         <p>The Extension does not:</p>
         <ul>
           <li>Transmit conversation content to external servers operated by the developer;</li>
-          <li>Store Perplexity AI credentials, session tokens, or conversation content in browser extension storage;</li>
+          <li>Store Perplexity AI credentials or session tokens in browser extension storage;</li>
           <li>Monitor or record browsing activity outside of the Perplexity AI domain;</li>
           <li>Employ analytics, advertising, or telemetry mechanisms.</li>
         </ul>
       </section>
 
+      <section id="export-progress">
+        <h2>4. Local Export Progress (Bulk Export)</h2>
+        <p>
+          When you use <strong>Export All Threads</strong>, the Extension may save export job metadata
+          locally in your browser using <code>chrome.storage.local</code> so a large export can resume
+          if interrupted. This checkpoint may include:
+        </p>
+        <ul>
+          <li>Thread identifiers (UUIDs), titles, slugs, and URLs from the thread list snapshot taken when the export started;</li>
+          <li>Export progress counters and the next index to resume from;</li>
+          <li>A list of successfully completed thread IDs (to avoid duplicate downloads on resume).</li>
+        </ul>
+        <p>
+          The Extension does <strong>not</strong> store full conversation message content in extension
+          storage. Message bodies are held in memory only during conversion and are written to your
+          Downloads directory.
+        </p>
+        <p>
+          This checkpoint remains on your device only. It is removed when the export completes,
+          when you discard saved progress, or when you uninstall the Extension. It is retained if
+          you cancel or if the export is interrupted, so you may use <strong>Resume Previous Export</strong>.
+        </p>
+      </section>
+
       <section id="authentication">
-        <h2>4. Authentication</h2>
+        <h2>5. Authentication</h2>
         <p>
           The Extension does not request your Perplexity AI account credentials and does not
           persist authentication information. The Extension relies upon your browser&rsquo;s
@@ -281,8 +305,8 @@
       </section>
 
       <section id="permissions">
-        <h2>5. Browser Permissions</h2>
-        <p>The Extension requests the following browser permission:</p>
+        <h2>6. Browser Permissions</h2>
+        <p>The Extension requests the following browser permissions:</p>
         <table>
           <thead>
             <tr>
@@ -295,31 +319,37 @@
               <td><code>host_permissions: https://www.perplexity.ai/*</code></td>
               <td>To execute a content script on Perplexity AI web pages and to communicate with Perplexity AI&rsquo;s application programming interface using your existing browser session.</td>
             </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>To save local bulk-export progress (thread IDs, titles, and counters) so interrupted exports can resume. No conversation bodies or credentials are stored.</td>
+            </tr>
           </tbody>
         </table>
         <p>
-          The Extension does not request <code>storage</code>, <code>cookies</code>,
-          <code>downloads</code>, or broad host permissions such as <code>&lt;all_urls&gt;</code>.
+          The Extension does not request <code>cookies</code>, <code>downloads</code>,
+          or broad host permissions such as <code>&lt;all_urls&gt;</code>.
         </p>
       </section>
 
       <section id="third-parties">
-        <h2>6. Third-Party Services</h2>
-        <p><span class="subsection-label">6.1 Perplexity AI.</span> The Extension communicates exclusively with <code>www.perplexity.ai</code> for the purpose of retrieving user-initiated export data. Your use of Perplexity AI&rsquo;s services is subject to Perplexity AI&rsquo;s own terms of service and privacy policy.</p>
-        <p><span class="subsection-label">6.2 Buy Me a Coffee.</span> The Extension&rsquo;s user interface includes an optional hyperlink to a third-party support platform (buymeacoffee.com). No information is transmitted to that platform unless you independently choose to navigate to it.</p>
+        <h2>7. Third-Party Services</h2>
+        <p><span class="subsection-label">7.1 Perplexity AI.</span> The Extension communicates exclusively with <code>www.perplexity.ai</code> for the purpose of retrieving user-initiated export data. Your use of Perplexity AI&rsquo;s services is subject to Perplexity AI&rsquo;s own terms of service and privacy policy.</p>
+        <p><span class="subsection-label">7.2 Buy Me a Coffee.</span> The Extension&rsquo;s user interface includes an optional hyperlink to a third-party support platform (buymeacoffee.com). No information is transmitted to that platform unless you independently choose to navigate to it.</p>
       </section>
 
       <section id="retention">
-        <h2>7. Data Retention</h2>
+        <h2>8. Data Retention</h2>
         <p>
-          The Extension does not retain conversation data after the export process is complete.
-          Files saved to your Downloads directory remain under your control and are subject to
-          your own data management practices.
+          Exported Markdown files remain on your device in your Downloads directory under your control.
+        </p>
+        <p>
+          Bulk-export checkpoint metadata is retained locally only until the job finishes, you discard
+          it, or you uninstall the Extension. The developer does not receive or retain any of this data.
         </p>
       </section>
 
       <section id="children">
-        <h2>8. Children&rsquo;s Privacy</h2>
+        <h2>9. Children&rsquo;s Privacy</h2>
         <p>
           The Extension is not directed to individuals under the age of 13. We do not knowingly
           collect personal information from children.
@@ -327,7 +357,7 @@
       </section>
 
       <section id="changes">
-        <h2>9. Amendments to This Policy</h2>
+        <h2>10. Amendments to This Policy</h2>
         <p>
           We reserve the right to revise this Policy at any time to reflect changes in the
           Extension&rsquo;s functionality or applicable requirements. The Effective Date at the
@@ -337,7 +367,7 @@
       </section>
 
       <section id="contact">
-        <h2>10. Contact Information</h2>
+        <h2>11. Contact Information</h2>
         <p>
           For inquiries regarding this Privacy Policy or the Extension&rsquo;s data practices,
           please contact the developer at
@@ -346,7 +376,7 @@
       </section>
 
       <section id="disclaimer">
-        <h2>11. Disclaimer</h2>
+        <h2>12. Disclaimer</h2>
         <p>
           Perplexity Chat Exporter is an independent software application. It is not affiliated
           with, endorsed by, or sponsored by Perplexity AI or its parent companies.
