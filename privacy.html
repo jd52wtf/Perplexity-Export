@@ -205,7 +205,7 @@
     <header class="document-header">
       <p class="product">Perplexity Chat Exporter</p>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Effective Date: <time datetime="2026-06-11">June 11, 2026</time></p>
+      <p class="effective-date">Effective Date: <time datetime="2026-09-05">September 5, 2026</time></p>
     </header>
 
     <div class="preamble">
@@ -246,7 +246,7 @@
           <li>Authentication session status, for the purpose of verifying that you are signed in to Perplexity AI.</li>
         </ul>
         <p>
-          Such information is accessed only upon your explicit initiation of an export action.
+          Conversation data is accessed when you initiate an export or Select Threads action. Session status is checked when you open the popup.
           The Extension retrieves this data from Perplexity AI&rsquo;s website using the session
           cookies maintained by your browser in the ordinary course of visiting that site.
         </p>
@@ -270,11 +270,18 @@
       </section>
 
       <section id="export-progress">
-        <h2>4. Local Export Progress (Bulk Export)</h2>
+        <h2>4. Local Storage Used by the Extension</h2>
         <p>
-          When you use <strong>Export All Threads</strong>, the Extension may save export job metadata
-          locally in your browser using <code>chrome.storage.local</code> so a large export can resume
-          if interrupted. This checkpoint may include:
+          The Extension may save limited metadata locally in your browser using
+          <code>chrome.storage.local</code>. It does <strong>not</strong> store full conversation
+          message content in extension storage. Message bodies are held in memory only during
+          conversion and are written to your Downloads directory.
+        </p>
+        <p>
+          <span class="subsection-label">4.1 Bulk-export checkpoint.</span>
+          When you use <strong>Export All Threads</strong> or export a selected set of threads,
+          the Extension may save export job metadata so a large export can resume if interrupted
+          or paused. This checkpoint may include:
         </p>
         <ul>
           <li>Thread identifiers (UUIDs), titles, slugs, and URLs from the thread list snapshot taken when the export started;</li>
@@ -282,15 +289,28 @@
           <li>A list of successfully completed thread IDs (to avoid duplicate downloads on resume).</li>
         </ul>
         <p>
-          The Extension does <strong>not</strong> store full conversation message content in extension
-          storage. Message bodies are held in memory only during conversion and are written to your
-          Downloads directory.
-        </p>
-        <p>
           This checkpoint remains on your device only. It is removed when the export completes,
           when you discard saved progress, or when you uninstall the Extension. It is retained if
-          you cancel or if the export is interrupted, so you may use <strong>Resume Previous Export</strong>.
+          you pause or if the export is interrupted, so you may use <strong>Resume Previous Export</strong>.
         </p>
+        <p>
+          <span class="subsection-label">4.2 Select Threads list cache.</span>
+          When you use <strong>Select Threads to Export</strong>, the Extension may temporarily save
+          the thread list index (UUIDs, titles, slugs, and related list metadata) plus your search
+          text and checkbox selections. This allows the picker to reopen after you close the popup
+          and allows list indexing to finish in the background while a Perplexity tab remains open.
+        </p>
+        <p>
+          This cache remains on your device only. It is removed when you leave the picker
+          (<strong>Back</strong>), start an export from the picker, cancel indexing, or uninstall
+          the Extension. It is refreshed when you use <strong>Refresh list</strong>.
+        </p>
+      </section>
+
+      <section id="failed-sessions">
+        <h2>4.3 Failed Sessions Report</h2>
+        <p>The Extension saves a local report of chat exports that return an error. It contains chat IDs where available, titles, Perplexity chat links, fixed failure explanations, and timestamps. Message bodies, raw API error responses, and credentials are not included.</p>
+        <p>The report remains available after a bulk export completes or the popup closes. A new single or bulk export resets it; <strong>Clear list</strong> removes its entries, and uninstall removes all extension storage. Resuming preserves failures. Resuming an older checkpoint can reconstruct failed chat metadata if another export replaced the report. Thread-list errors do not create failed-chat entries.</p>
       </section>
 
       <section id="authentication">
@@ -321,7 +341,7 @@
             </tr>
             <tr>
               <td><code>storage</code></td>
-              <td>To save local bulk-export progress (thread IDs, titles, and counters) so interrupted exports can resume. No conversation bodies or credentials are stored.</td>
+              <td>To save local bulk-export progress, a temporary Select Threads list cache, and the latest Failed Sessions report (chat metadata and fixed failure explanations). No conversation bodies or credentials are stored.</td>
             </tr>
           </tbody>
         </table>
@@ -343,8 +363,9 @@
           Exported Markdown files remain on your device in your Downloads directory under your control.
         </p>
         <p>
-          Bulk-export checkpoint metadata is retained locally only until the job finishes, you discard
-          it, or you uninstall the Extension. The developer does not receive or retain any of this data.
+          Bulk-export checkpoint metadata, the Select Threads list cache, and the Failed Sessions report are retained locally only
+          until cleared as described in Section 4, or until you uninstall the Extension. The developer
+          does not receive or retain any of this data.
         </p>
       </section>
 
